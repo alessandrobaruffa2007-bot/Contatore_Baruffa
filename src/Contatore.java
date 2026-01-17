@@ -1,6 +1,6 @@
 public class Contatore implements Runnable {
 
-    private static int count = 0;
+    private static int count = 5000;
 
     @Override
     public void run() {

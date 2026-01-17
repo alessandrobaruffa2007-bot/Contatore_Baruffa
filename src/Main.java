@@ -1,5 +1,4 @@
-
-    public static void main(String[] args) throws InterruptedException {
+  public static void main(String[] args) throws InterruptedException {
 
         Thread t1 = new Thread(new Counter());
         Thread t2 = new Thread(new Counter());
